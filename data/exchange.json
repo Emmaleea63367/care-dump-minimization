@@ -1,0 +1,376 @@
+{
+  "initial_count": 11,
+  "operations": {
+    "publish-diagnostic": [
+      "case",
+      "revision",
+      "bundle",
+      "build",
+      "parts"
+    ],
+    "notify-withdrawal": [
+      "case",
+      "bundle",
+      "receiver"
+    ],
+    "preserve-original": [
+      "dump",
+      "start",
+      "length",
+      "until"
+    ],
+    "purge-original": [
+      "dump",
+      "start",
+      "length"
+    ]
+  },
+  "events": [
+    {
+      "id": "dump-001",
+      "stream": "storage-policy",
+      "at": "2026-12-02T07:00:00Z",
+      "body": {
+        "rev": 1,
+        "max_bytes": 96,
+        "soft_min": 45,
+        "hard_min": 90
+      }
+    },
+    {
+      "id": "dump-002",
+      "stream": "raw",
+      "at": "2026-12-02T07:00:00Z",
+      "body": {
+        "dump": "D7",
+        "address": "0x3000",
+        "hex": "0102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f204c4f43414c2d4f4e4c592d41392121303132333435363738393a3b3c3d3e3f40",
+        "at": "07:00",
+        "boot": "b7",
+        "build": "A7"
+      }
+    },
+    {
+      "id": "dump-003",
+      "stream": "objects",
+      "at": "2026-12-02T07:01:00Z",
+      "body": {
+        "dump": "D7",
+        "boot": "b7",
+        "build": "A7",
+        "rev": 1,
+        "mappings": [
+          {
+            "virtual": "0x3000",
+            "offset": 0,
+            "length": 64,
+            "mod_offset": 16,
+            "mod": "libtone"
+          },
+          {
+            "virtual": "0x9000",
+            "offset": 24,
+            "length": 32,
+            "mod_offset": 40,
+            "mod": "libtone"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dump-004",
+      "stream": "symbols",
+      "at": "2026-12-02T07:03:00Z",
+      "body": {
+        "build": "A7",
+        "mod": "libtone",
+        "frames": [
+          {
+            "offset": 18,
+            "name": "tone_read"
+          },
+          {
+            "offset": 41,
+            "name": "tone_receive"
+          },
+          {
+            "offset": 66,
+            "name": "tone_finish"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dump-005",
+      "stream": "classification",
+      "at": "2026-12-02T07:05:00Z",
+      "body": {
+        "dump": "D7",
+        "boot": "b7",
+        "build": "A7",
+        "rev": 1,
+        "regions": [
+          {
+            "offset": 0,
+            "length": 32,
+            "state": "ordinary"
+          },
+          {
+            "offset": 32,
+            "length": 16,
+            "state": "sensitive"
+          },
+          {
+            "offset": 48,
+            "length": 12,
+            "state": "ordinary"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dump-006",
+      "stream": "cases",
+      "at": "2026-12-02T07:06:00Z",
+      "body": {
+        "case": "T17",
+        "rev": 1,
+        "dump": "D7",
+        "boot": "b7",
+        "build": "A7",
+        "receiver": "vendor-A",
+        "frames": [
+          "0x3002",
+          "0x9001"
+        ],
+        "context": [
+          {
+            "virtual": "0x9018",
+            "length": 8
+          }
+        ]
+      }
+    },
+    {
+      "id": "dump-007",
+      "stream": "cases",
+      "at": "2026-12-02T07:07:00Z",
+      "body": {
+        "case": "T18",
+        "rev": 1,
+        "dump": "D7",
+        "boot": "b7",
+        "build": "A7",
+        "receiver": "vendor-A",
+        "frames": [
+          "0x3002"
+        ],
+        "context": []
+      }
+    },
+    {
+      "id": "dump-008",
+      "stream": "delivery",
+      "at": "2026-12-02T07:08:00Z",
+      "body": {
+        "id": "send-t17",
+        "case": "T17",
+        "revision": 1,
+        "bundle": "B17",
+        "receiver": "vendor-A",
+        "state": "available",
+        "stored": true,
+        "parts": [
+          [
+            48,
+            56
+          ]
+        ]
+      }
+    },
+    {
+      "id": "dump-009",
+      "stream": "delivery",
+      "at": "2026-12-02T07:08:00Z",
+      "body": {
+        "id": "send-t18",
+        "case": "T18",
+        "revision": 1,
+        "bundle": "B18",
+        "receiver": "vendor-A",
+        "state": "available",
+        "stored": true,
+        "parts": [
+          [
+            0,
+            8
+          ]
+        ]
+      }
+    },
+    {
+      "id": "dump-010",
+      "stream": "holds",
+      "at": "2026-12-02T07:10:00Z",
+      "body": {
+        "dump": "D7",
+        "start": 24,
+        "length": 32,
+        "authorized": true,
+        "until": "08:40"
+      }
+    },
+    {
+      "id": "dump-011",
+      "stream": "symbols",
+      "at": "2026-12-02T07:10:00Z",
+      "body": {
+        "build": "A8",
+        "mod": "libtone",
+        "frames": [
+          {
+            "offset": 18,
+            "name": "tone_exit"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dump-012",
+      "stream": "classification",
+      "at": "2026-12-02T07:31:00Z",
+      "body": {
+        "dump": "D7",
+        "boot": "b7",
+        "build": "A7",
+        "rev": 2,
+        "regions": [
+          {
+            "offset": 0,
+            "length": 32,
+            "state": "ordinary"
+          },
+          {
+            "offset": 32,
+            "length": 24,
+            "state": "sensitive"
+          },
+          {
+            "offset": 56,
+            "length": 4,
+            "state": "ordinary"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dump-013",
+      "stream": "cases",
+      "at": "2026-12-02T07:34:00Z",
+      "body": {
+        "case": "T17",
+        "rev": 2,
+        "dump": "D7",
+        "boot": "b7",
+        "build": "A7",
+        "receiver": "vendor-A",
+        "frames": [
+          "0x3002"
+        ],
+        "context": [
+          {
+            "virtual": "0x9008",
+            "length": 24
+          }
+        ]
+      }
+    },
+    {
+      "id": "dump-014",
+      "stream": "clock",
+      "at": "2026-12-02T07:46:00Z",
+      "body": {
+        "now": "07:46"
+      }
+    },
+    {
+      "id": "dump-015",
+      "stream": "raw",
+      "at": "2026-12-02T08:00:00Z",
+      "body": {
+        "dump": "D8",
+        "address": "0x5000",
+        "hex": "403f3e3d3c3b3a39383736353433323130212139412d594c4e4f2d4c41434f4c201f1e1d1c1b1a191817161514131211100f0e0d0c0b0a090807060504030201",
+        "at": "08:00",
+        "boot": "b8",
+        "build": "A8"
+      }
+    },
+    {
+      "id": "dump-016",
+      "stream": "objects",
+      "at": "2026-12-02T08:02:00Z",
+      "body": {
+        "dump": "D8",
+        "boot": "b8",
+        "build": "A8",
+        "rev": 1,
+        "mappings": [
+          {
+            "virtual": "0x5000",
+            "offset": 0,
+            "length": 64,
+            "mod_offset": 8,
+            "mod": "libtone"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dump-017",
+      "stream": "clock",
+      "at": "2026-12-02T08:30:00Z",
+      "body": {
+        "now": "08:30"
+      }
+    },
+    {
+      "id": "dump-018",
+      "stream": "retention",
+      "at": "2026-12-02T08:31:00Z",
+      "body": {
+        "id": "purge-d7",
+        "dump": "D7",
+        "ranges": [
+          [
+            0,
+            64
+          ]
+        ],
+        "state": "effective"
+      }
+    },
+    {
+      "id": "dump-019",
+      "stream": "cases",
+      "at": "2026-12-02T08:35:00Z",
+      "body": {
+        "case": "T17",
+        "rev": 3,
+        "dump": "D7",
+        "boot": "b7",
+        "build": "A7",
+        "receiver": "vendor-A",
+        "frames": [
+          "0x3002"
+        ],
+        "context": [
+          {
+            "virtual": "0x901b",
+            "length": 2
+          }
+        ]
+      }
+    }
+  ]
+}
